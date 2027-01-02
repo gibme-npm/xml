@@ -52,6 +52,6 @@
     "fast-xml-parser": "^5.12.2"
   },
   "resolutions": {
-    "minimatch": "^11.0.8"
+    "minimatch": "^10.2.5"
   }
 }
